@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* Global defaults for the app */
+html, body, #root { height: 100%; }
